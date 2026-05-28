@@ -62,6 +62,9 @@
 ### Refactoring
 - Never refactor or rewrite components without preserving all existing functionality — inventory current features before rewriting, verify each feature works after, and get explicit confirmation before removing any feature.
 
+### Dev Environment
+- Always start dev servers in the background as detached processes (hidden window, output redirected to log files) so they persist beyond the current shell session and don't block the terminal.
+
 ### Workflow
 - Always run the QA generator (`g-qa`) on first use in a new project to create a domain-specific QA agent tailored to that project's tech stack and data types. Then run the generated QA agent after implementing features to write and run tests.
 - Always run the pre-commit review agent (`g-pre-commit`) before committing code changes to catch security issues, logic errors, and performance problems early.
